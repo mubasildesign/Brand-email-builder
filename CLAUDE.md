@@ -1,0 +1,1 @@
+For requests to write or convert branded campaign emails, read brand-email-builder/SKILL.md and follow its workflow. Resolve its references and assets relative to brand-email-builder/. Look for brand files in the user's campaign project. The examples directory contains fictional previews only.

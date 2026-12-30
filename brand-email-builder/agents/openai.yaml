@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Email Builder"
+  short_description: "Create on-brand email copy and responsive HTML"
+  default_prompt: "Use $brand-email-builder to ask about my idea, brand, content and sending tool, then create email copy and matching HTML."
